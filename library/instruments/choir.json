@@ -1,0 +1,15 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "choir",
+  "name": "Choir",
+  "names": { "es": "Coro" },
+  "family": "voice",
+  "play": { "held": true, "reach": [42, 64], "pan": 0, "wet": 0.7 },
+  "zones": [
+    { "note": 45, "file": "choir.flac", "at": 0, "length": 6 },
+    { "note": 50, "file": "choir.flac", "at": 6, "length": 6 },
+    { "note": 55, "file": "choir.flac", "at": 12, "length": 6 },
+    { "note": 60, "file": "choir.flac", "at": 18, "length": 6 }
+  ]
+}

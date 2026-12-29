@@ -1,0 +1,27 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "lost",
+  "title": "Lost",
+  "titles": { "es": "Derrota" },
+  "notes": "After a defeat.",
+  "mode": "aeolian",
+  "key": 62,
+  "step": 0.42,
+  "bar": 6,
+  "once": true,
+  "form": [
+    "A:all"
+  ],
+  "sections": {
+    "A": {
+      "chords": "1 6 4 5 1 1",
+      "parts": [
+        { "tag": "all", "i": "fiddle", "oct": 0, "v": 0.28, "n": "5 _ _ 4 _ 3 | 3 _ _ 1 _ _ | 4 _ 3 1 _ 6, | 2 _ _ _ _ . | 1 _ _ _ _ _ | _ _ _ _ _ ." },
+        { "tag": "all", "i": "hum", "oct": -1, "v": 0.3, "p": "1 5" },
+        { "tag": "all", "i": "viols", "oct": -2, "v": 0.26, "p": "1 5" },
+        { "tag": "all", "i": "harp", "oct": -1, "v": 0.34, "a": "1 5 8 . . ." }
+      ]
+    }
+  }
+}

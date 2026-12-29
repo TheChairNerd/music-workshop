@@ -1,0 +1,17 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "oud",
+  "name": "Oud",
+  "names": { "es": "Ud" },
+  "family": "plucked",
+  "play": { "held": false, "ring": 1.1, "reach": [35, 67], "pan": 0.24, "wet": 0.26 },
+  "zones": [
+    { "note": 38, "file": "oud.flac", "at": 0, "length": 3 },
+    { "note": 43, "file": "oud.flac", "at": 3, "length": 3 },
+    { "note": 48, "file": "oud.flac", "at": 6, "length": 3 },
+    { "note": 53, "file": "oud.flac", "at": 9, "length": 3 },
+    { "note": 58, "file": "oud.flac", "at": 12, "length": 3 },
+    { "note": 63, "file": "oud.flac", "at": 15, "length": 3 }
+  ]
+}

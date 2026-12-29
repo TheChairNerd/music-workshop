@@ -1,0 +1,17 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "fiddle",
+  "name": "Fiddle",
+  "names": { "es": "Violín" },
+  "family": "bowed",
+  "play": { "held": true, "reach": [52, 84], "pan": 0.12, "wet": 0.46 },
+  "zones": [
+    { "note": 55, "file": "fiddle.flac", "at": 0, "length": 3.6 },
+    { "note": 60, "file": "fiddle.flac", "at": 3.6, "length": 3.6 },
+    { "note": 65, "file": "fiddle.flac", "at": 7.2, "length": 3.6 },
+    { "note": 70, "file": "fiddle.flac", "at": 10.8, "length": 3.6 },
+    { "note": 75, "file": "fiddle.flac", "at": 14.4, "length": 3.6 },
+    { "note": 80, "file": "fiddle.flac", "at": 18, "length": 3.6 }
+  ]
+}

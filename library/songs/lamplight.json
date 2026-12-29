@@ -1,0 +1,48 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "lamplight",
+  "title": "Lamplight",
+  "titles": { "es": "Luz de farol" },
+  "notes": "Industrial Age: lamps in the evening.",
+  "mode": "ionian",
+  "key": 56,
+  "step": 0.296,
+  "bar": 8,
+  "age": 6,
+  "own": true,
+  "form": [
+    "O:piano",
+    "A:piano+clar",
+    "A:piano+clar+viols+low",
+    "B:piano+brass+viols+low+soft",
+    "A:piano+clar+viols+low+soft",
+    "O:piano"
+  ],
+  "sections": {
+    "O": {
+      "chords": "1 6 4 5",
+      "parts": [{ "tag": "piano", "i": "piano", "oct": 0, "v": 0.32, "a": "1, 5, 1 3 5 3 1 5," }]
+    },
+    "A": {
+      "chords": "1 6 4 5 3 6 2 5",
+      "parts": [
+        { "tag": "piano", "i": "piano", "oct": 0, "v": 0.3, "a": "1, 5, 1 3 5 3 1 5," },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.4, "a": "1 _ _ _ _ _ 5, _" },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.17, "p": "1 5 10" },
+        { "tag": "soft", "v": 0.18, "d": "b . . b . . b ." },
+        { "tag": "clar", "i": "clarinet", "oct": 0, "v": 0.23, "n": "3 _ _ 2 3 _ 5 _ | 6 _ _ _ 3 _ _ . | 4 _ _ 3 4 _ 6 _ | 5 _ _ _ _ _ . . | 7 _ _ 6 5 _ 3 _ | 6 _ _ 5 3 _ 1 _ | 2 _ 3 _ 4 _ 6 _ | 5 _ _ _ 2 _ . .", "turn": 0.2 }
+      ]
+    },
+    "B": {
+      "chords": "4 5 3 6 4 5 1 1",
+      "parts": [
+        { "tag": "piano", "i": "piano", "oct": 0, "v": 0.3, "a": "1, 5, 1 3 5 3 1 5," },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.4, "a": "1 _ _ _ _ _ 5, _" },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.2, "p": "1 5 10" },
+        { "tag": "soft", "v": 0.18, "d": "b . . b . . b ." },
+        { "tag": "brass", "i": "brass", "oct": 0, "v": 0.2, "n": "6 _ _ 8 6 _ 4 _ | 5 _ _ 7 9 _ _ . | 7 _ _ 5 7 _ 5 _ | 8 _ _ _ 6 _ . . | 6 _ _ 8 6 _ 4 _ | 7 _ _ 9 7 _ 5 _ | 8 _ _ _ _ _ _ _ | 5 _ _ _ . . . ." }
+      ]
+    }
+  }
+}

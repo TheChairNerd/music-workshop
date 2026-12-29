@@ -1,0 +1,55 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "signal",
+  "title": "Signal",
+  "titles": { "es": "Señal" },
+  "notes": "Modern Age: a call without an answer.",
+  "mode": "aeolian",
+  "key": 61,
+  "step": 0.29,
+  "bar": 8,
+  "vol": 0.88,
+  "age": 7,
+  "own": true,
+  "form": [
+    "O:glass+pad",
+    "A:glass+pad+piano",
+    "A:glass+pad+piano+low+tick",
+    "B:glass+pad+gtr+low+kit+tick",
+    "A:glass+pad+piano+low+kit+tick+viols",
+    "O:glass+pad"
+  ],
+  "sections": {
+    "O": {
+      "chords": "1 6 3 7",
+      "parts": [
+        { "tag": "glass", "i": "glass", "oct": 0, "v": 0.15, "a": "1 . 5 . 8 . 5 ." },
+        { "tag": "pad", "i": "pad", "oct": -1, "v": 0.24, "p": "1 5 8" }
+      ]
+    },
+    "A": {
+      "chords": "1 6 3 7 1 6 3 7",
+      "parts": [
+        { "tag": "glass", "i": "glass", "oct": 0, "v": 0.13, "a": "1 . 5 . 8 . 5 ." },
+        { "tag": "pad", "i": "pad", "oct": -1, "v": 0.24, "p": "1 5 8" },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.16, "p": "1 5 10" },
+        { "tag": "low", "i": "sub", "oct": -2, "v": 0.28, "a": "1 _ _ _ _ _ _ ." },
+        { "tag": "kit", "v": 0.26, "d": "E . . . e . . ." },
+        { "tag": "tick", "v": 0.11, "d": ". x . x . x x x" },
+        { "tag": "piano", "i": "piano", "oct": 0, "v": 0.51, "n": "5 _ _ _ 4 _ 3 _ | 3 _ _ _ _ _ 1 _ | 7, _ _ _ 5 _ 3 _ | 2 _ _ _ _ _ . . | 8 _ _ _ 7 _ 5 _ | 6 _ _ _ 5 _ 3 _ | 5 _ _ 4 3 _ 5, _ | 2 _ _ _ . . . ." }
+      ]
+    },
+    "B": {
+      "chords": "4 1 7 3 4 1 5 5",
+      "parts": [
+        { "tag": "glass", "i": "glass", "oct": 0, "v": 0.13, "a": "1 . 5 . 8 . 10 ." },
+        { "tag": "pad", "i": "pad", "oct": -1, "v": 0.26, "p": "1 5 8" },
+        { "tag": "low", "i": "sub", "oct": -2, "v": 0.28, "a": "1 _ _ . 1 _ _ ." },
+        { "tag": "kit", "v": 0.28, "d": "E . . E e . . ." },
+        { "tag": "tick", "v": 0.11, "d": "x x . x x x . x" },
+        { "tag": "gtr", "i": "guitar", "oct": 0, "v": 0.45, "n": "6 _ _ 5 4 _ 6 _ | 5 _ _ _ 3 _ _ . | 4 _ _ 5 7 _ 9 _ | 7 _ _ _ 5 _ . . | 8 _ _ 7 6 _ 4 _ | 5 _ _ 3 8 _ _ . | 7 _ _ _ 5 _ 4 _ | 2 _ _ _ _ _ . ." }
+      ]
+    }
+  }
+}

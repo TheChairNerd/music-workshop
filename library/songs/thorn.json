@@ -1,0 +1,43 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "thorn",
+  "title": "Shield and thorn",
+  "titles": { "es": "Escudo y espino" },
+  "notes": "Battle, second: a fast round.",
+  "mode": "aeolian",
+  "key": 67,
+  "step": 0.176,
+  "bar": 6,
+  "war": true,
+  "form": [
+    "A:war+dulcimer+low",
+    "A:war+dulcimer+low+fiddle",
+    "B:war+low+horn+viols",
+    "B:war+low+horn+viols+choir+roll",
+    "A:war+dulcimer+low+fiddle+flute"
+  ],
+  "sections": {
+    "A": {
+      "chords": "1 3 4 5 1 6 4/7 1",
+      "parts": [
+        { "tag": "dulcimer", "i": "dulcimer", "oct": 0, "v": 0.36, "n": "1 . 1 3 2 1 | 5 . 5 4 _ 3 | 4 . 4 6 5 4 | 5 _ _ . . 5 | 8 . 8 7 6 5 | 6 . 6 5 4 3 | 4 3 2 3 2 7, | 1 _ _ . . ." },
+        { "tag": "fiddle", "i": "fiddle", "oct": 0, "v": 0.28, "n": "1 . 1 3 2 1 | 5 . 5 4 _ 3 | 4 . 4 6 5 4 | 5 _ _ . . 5 | 8 . 8 7 6 5 | 6 . 6 5 4 3 | 4 3 2 3 2 7, | 1 _ _ . . ." },
+        { "tag": "flute", "i": "flute", "oct": 1, "v": 0.2, "n": "5 _ _ _ _ _ | 3 _ _ _ _ _ | 4 _ _ _ _ _ | 2 _ _ _ _ _ | 5 _ _ _ _ _ | 6 _ _ _ _ _ | 4 _ _ 2 _ _ | 1 _ _ _ _ ." },
+        { "tag": "low", "i": "oud", "oct": -2, "v": 0.46, "a": "1 . 1 5 . 1" },
+        { "tag": "war", "v": 0.62, "d": "W . t w t k" }
+      ]
+    },
+    "B": {
+      "chords": "1 3 4 5 1 6 4/7 1",
+      "parts": [
+        { "tag": "horn", "i": "horn", "oct": -1, "v": 0.4, "n": "1 _ _ 5 _ _ | 7 _ _ 5 _ _ | 6 _ _ 4 _ _ | 5 _ _ _ _ . | 8 _ _ 7 _ _ | 6 _ _ 3 _ _ | 4 _ _ 2 _ _ | 1 _ _ _ _ ." },
+        { "tag": "viols", "i": "viols", "oct": -2, "v": 0.32, "p": "1 5 8" },
+        { "tag": "choir", "i": "choir", "oct": -2, "v": 0.32, "p": "1 5 8" },
+        { "tag": "low", "i": "oud", "oct": -2, "v": 0.46, "a": "1 1 1 5 1 1" },
+        { "tag": "war", "v": 0.66, "d": "W . t w . t" },
+        { "tag": "roll", "v": 0.44, "d": "t k t t k T" }
+      ]
+    }
+  }
+}

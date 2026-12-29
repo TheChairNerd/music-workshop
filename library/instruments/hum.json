@@ -1,0 +1,14 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "hum",
+  "name": "Humming",
+  "names": { "es": "Boca cerrada" },
+  "family": "voice",
+  "play": { "held": true, "reach": [42, 63], "pan": 0, "wet": 0.7 },
+  "zones": [
+    { "note": 45, "file": "hum.flac", "at": 0, "length": 6 },
+    { "note": 52, "file": "hum.flac", "at": 6, "length": 6 },
+    { "note": 59, "file": "hum.flac", "at": 12, "length": 6 }
+  ]
+}

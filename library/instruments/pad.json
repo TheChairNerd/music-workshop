@@ -1,0 +1,15 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "pad",
+  "name": "Pad",
+  "names": { "es": "Colchón" },
+  "family": "synth",
+  "play": { "held": true, "reach": [40, 68], "pan": 0, "wet": 0.5 },
+  "zones": [
+    { "note": 43, "file": "pad.flac", "at": 0, "length": 6 },
+    { "note": 50, "file": "pad.flac", "at": 6, "length": 6 },
+    { "note": 57, "file": "pad.flac", "at": 12, "length": 6 },
+    { "note": 64, "file": "pad.flac", "at": 18, "length": 6 }
+  ]
+}

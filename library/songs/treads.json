@@ -1,0 +1,55 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "treads",
+  "title": "Treads",
+  "titles": { "es": "Orugas" },
+  "notes": "Industrial Age, battle.",
+  "mode": "aeolian",
+  "key": 57,
+  "step": 0.172,
+  "bar": 8,
+  "vol": 0.78,
+  "war": true,
+  "age": 6,
+  "own": true,
+  "form": [
+    "C:kit+low",
+    "A:kit+low+brass",
+    "A:kit+low+brass+viols+run",
+    "B:kit+low+brass+viols+run",
+    "C:kit+low+choir",
+    "B:kit+low+brass+viols+run+choir"
+  ],
+  "sections": {
+    "A": {
+      "chords": "1 7 6 7 4 4 5 5",
+      "parts": [
+        { "tag": "kit", "v": 0.44, "d": "W g g S g g S g | B g g S g g S S" },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.62, "a": "1 1 . 1 1 . 1 ." },
+        { "tag": "run", "i": "viols", "oct": -1, "v": 0.16, "a": "1 _ _ _ 3 _ _ _" },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.24, "p": "1 5" },
+        { "tag": "brass", "i": "brass", "oct": -1, "v": 0.59, "n": "1 _ _ _ _ _ 3 _ | 2 _ _ _ _ _ _ . | 1 _ _ _ 6, _ 1 _ | 7, _ _ _ _ _ _ . | 4 _ _ _ 3 _ 1 _ | 6 _ _ _ 5 _ 4 _ | 5 _ _ _ _ _ 4 _ | 2 _ _ _ . . . ." }
+      ]
+    },
+    "B": {
+      "chords": "1 3 4 6 1 3 5 1",
+      "parts": [
+        { "tag": "kit", "v": 0.46, "d": "B . S g B B S g | B . S g B S S S" },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.62, "a": "1 1 5, 1 1 5, 1 1" },
+        { "tag": "run", "i": "piano", "oct": -1, "v": 0.24, "a": "1 5 8 5 1 5 8 5" },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.26, "p": "1 5 10" },
+        { "tag": "choir", "i": "choir", "oct": -1, "v": 0.24, "p": "1 5 8" },
+        { "tag": "brass", "i": "brass", "oct": 0, "v": 0.53, "n": "5 _ 5 _ 5 4 3 4 | 5 _ _ _ 7 _ 5 _ | 6 _ 6 _ 6 5 4 5 | 6 _ _ _ 8 _ 6 _ | 8 _ 8 _ 7 _ 5 _ | 7 _ _ _ 5 _ 3 _ | 4 _ 2 _ 5 _ 7 _ | 8 _ _ _ . . . ." }
+      ]
+    },
+    "C": {
+      "chords": "1 1 6 5",
+      "parts": [
+        { "tag": "kit", "v": 0.46, "d": "W . S g S g S g | W . S g S S R ." },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.62, "a": "1 . . 1 . . 1 ." },
+        { "tag": "choir", "i": "choir", "oct": -1, "v": 0.28, "p": "1 5 8" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "clarinet",
+  "name": "Clarinet",
+  "names": { "es": "Clarinete" },
+  "family": "wind",
+  "play": { "held": true, "reach": [50, 84], "pan": -0.24, "wet": 0.42 },
+  "zones": [
+    { "note": 52, "file": "clarinet.flac", "at": 0, "length": 3.2 },
+    { "note": 59, "file": "clarinet.flac", "at": 3.2, "length": 3.2 },
+    { "note": 66, "file": "clarinet.flac", "at": 6.4, "length": 3.2 },
+    { "note": 73, "file": "clarinet.flac", "at": 9.6, "length": 3.2 },
+    { "note": 80, "file": "clarinet.flac", "at": 12.8, "length": 3.2 }
+  ]
+}

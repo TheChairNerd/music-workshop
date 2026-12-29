@@ -1,0 +1,16 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "flute",
+  "name": "Flute",
+  "names": { "es": "Flauta" },
+  "family": "wind",
+  "play": { "held": true, "reach": [64, 92], "pan": 0.16, "wet": 0.5 },
+  "zones": [
+    { "note": 67, "file": "flute.flac", "at": 0, "length": 3.4 },
+    { "note": 72, "file": "flute.flac", "at": 3.4, "length": 3.4 },
+    { "note": 77, "file": "flute.flac", "at": 6.8, "length": 3.4 },
+    { "note": 82, "file": "flute.flac", "at": 10.2, "length": 3.4 },
+    { "note": 87, "file": "flute.flac", "at": 13.6, "length": 3.4 }
+  ]
+}

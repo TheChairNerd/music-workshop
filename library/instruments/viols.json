@@ -1,0 +1,16 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "viols",
+  "name": "Viols",
+  "names": { "es": "Violas" },
+  "family": "bowed",
+  "play": { "held": true, "reach": [35, 69], "pan": 0, "wet": 0.5 },
+  "zones": [
+    { "note": 38, "file": "viols.flac", "at": 0, "length": 6 },
+    { "note": 45, "file": "viols.flac", "at": 6, "length": 6 },
+    { "note": 52, "file": "viols.flac", "at": 12, "length": 6 },
+    { "note": 59, "file": "viols.flac", "at": 18, "length": 6 },
+    { "note": 66, "file": "viols.flac", "at": 24, "length": 6 }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "weir",
+  "title": "Weir",
+  "titles": { "es": "La presa" },
+  "notes": "Any mild season: an afternoon by the mill.",
+  "mode": "ionian",
+  "key": 62,
+  "step": 0.318,
+  "bar": 6,
+  "seasons": [0, 1, 2],
+  "form": [
+    "O:harp",
+    "A:harp+lead",
+    "A:harp+lead+hum+low",
+    "B:harp+fiddle+hum+low",
+    "A:harp+lead+fiddle+low+hum",
+    "O:harp"
+  ],
+  "sections": {
+    "O": {
+      "chords": "1 4 1 5",
+      "parts": [{ "tag": "harp", "i": "harp", "oct": 0, "v": 0.44, "a": "1 5 8 10 8 5" }]
+    },
+    "A": {
+      "chords": "1 4 5 6 2 1 5 1",
+      "parts": [
+        { "tag": "harp", "i": "harp", "oct": -1, "v": 0.44, "a": "1 5 8 10 8 5" },
+        { "tag": "lead", "i": "lute", "oct": 0, "v": 0.5, "n": "5 _ 3 _ 5 _ | 6 _ _ _ 8 _ | 7 _ 5 _ 4 _ | 3 _ _ _ _ . | 4 _ 2 _ 4 _ | 5 _ _ _ 8 _ | 7 _ 5 _ 2 _ | 1 _ _ _ _ .", "turn": 0.3 },
+        { "tag": "fiddle", "i": "fiddle", "oct": 0, "v": 0.15, "n": "3 _ _ _ _ _ | 4 _ _ _ _ _ | 5 _ _ _ 2 _ | 1 _ _ _ _ . | 2 _ _ _ _ _ | 3 _ _ _ 5 _ | 4 _ _ _ 2 _ | 1 _ _ _ _ ." },
+        { "tag": "hum", "i": "hum", "oct": -1, "v": 0.2, "p": "1 5" },
+        { "tag": "low", "i": "oud", "oct": -1, "v": 0.3, "a": "1 _ _ _ 5 _" }
+      ]
+    },
+    "B": {
+      "chords": "1 1 5 4 4 1 5 1",
+      "parts": [
+        { "tag": "harp", "i": "harp", "oct": -1, "v": 0.42, "a": "1 5 8 12 10 8" },
+        { "tag": "fiddle", "i": "fiddle", "oct": 0, "v": 0.27, "n": "8 _ _ 7 8 9 | 10 _ _ 9 8 _ | 9 _ _ 7 5 _ | 6 _ _ _ _ . | 4 _ _ 5 6 _ | 5 _ _ 3 1 _ | 2 _ 3 _ ~2 _ | 1 _ _ _ _ ." },
+        { "tag": "hum", "i": "hum", "oct": -1, "v": 0.22, "p": "1 5 8" },
+        { "tag": "low", "i": "oud", "oct": -1, "v": 0.3, "a": "1 _ _ _ 5 _" }
+      ]
+    }
+  }
+}

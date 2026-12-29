@@ -1,0 +1,54 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "title",
+  "title": "Main theme",
+  "titles": { "es": "Tema principal" },
+  "notes": "A rising fifth and a long way home.",
+  "mode": "dorian",
+  "key": 62,
+  "step": 0.352,
+  "bar": 6,
+  "form": [
+    "O:drone+harp",
+    "A:drone+harp+ney",
+    "A:drone+lute+flute+viols+soft",
+    "B:drone+lute+viols+horn+choir+drum",
+    "A:drone+lute+flute+ney+viols+choir+drum",
+    "O:drone+harp"
+  ],
+  "sections": {
+    "O": {
+      "chords": "1 1 7 1",
+      "parts": [
+        { "tag": "drone", "i": "drone", "oct": -2, "v": 0.3, "p": "1 5" },
+        { "tag": "harp", "i": "harp", "oct": -1, "v": 0.42, "a": "1 5 8 10 8 5" }
+      ]
+    },
+    "A": {
+      "chords": "1 3 7 5 1 5 4 1",
+      "parts": [
+        { "tag": "drone", "i": "drone", "oct": -2, "v": 0.24, "p": "1 5", "root": 1 },
+        { "tag": "harp", "i": "harp", "oct": -1, "v": 0.36, "a": "1 5 8 10 8 5" },
+        { "tag": "lute", "i": "lute", "oct": -1, "v": 0.44, "a": "1 5 8 5 10 8" },
+        { "tag": "ney", "i": "ney", "oct": 0, "v": 0.42, "n": "1 _ 5 7 _ 6 | 5 _ _ 4 _ 5 | 3 _ 4 2 _ 1 | 2 _ _ _ _ . | 1 _ 5 7 _ 8 | 9 _ 8 7 _ 5 | 6 _ 5 4 _ 2 | 1 _ _ _ _ ." },
+        { "tag": "flute", "i": "flute", "oct": 1, "v": 0.34, "n": "1 _ 5 7 _ 6 | 5 _ _ 4 _ 5 | 3 _ 4 2 _ 1 | 2 _ _ _ _ . | 1 _ 5 7 _ 8 | 9 _ 8 7 _ 5 | 6 _ 5 4 _ 2 | 1 _ _ _ _ .", "turn": 0.5 },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.26, "p": "1 5 10" },
+        { "tag": "choir", "i": "choir", "oct": -1, "v": 0.24, "p": "1 5" },
+        { "tag": "soft", "v": 0.34, "d": "D . . t . k" },
+        { "tag": "drum", "v": 0.52, "d": "D . t D t k" }
+      ]
+    },
+    "B": {
+      "chords": "1 3 4 5 4 3 7 1",
+      "parts": [
+        { "tag": "drone", "i": "drone", "oct": -2, "v": 0.22, "p": "1 5", "root": 1 },
+        { "tag": "lute", "i": "lute", "oct": -1, "v": 0.42, "a": "1 5 8 10 8 5" },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.3, "p": "1 5 10" },
+        { "tag": "horn", "i": "horn", "oct": -1, "v": 0.4, "n": "8 _ 9 10 _ 9 | 8 _ 7 5 _ _ | 6 _ 7 8 _ 6 | 5 _ _ _ _ . | 4 _ 5 6 _ 8 | 7 _ 5 4 _ 5 | 3 _ 4 2 _ 7, | 1 _ _ _ _ ." },
+        { "tag": "choir", "i": "choir", "oct": -1, "v": 0.32, "p": "1 5 8" },
+        { "tag": "drum", "v": 0.56, "d": "W . t D t k" }
+      ]
+    }
+  }
+}

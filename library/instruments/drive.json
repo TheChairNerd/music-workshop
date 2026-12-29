@@ -1,0 +1,15 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "drive",
+  "name": "Heavy guitar",
+  "names": { "es": "Guitarra pesada" },
+  "family": "plucked",
+  "play": { "held": false, "ring": 0.05, "reach": [36, 57], "pan": -0.16, "wet": 0.2 },
+  "zones": [
+    { "note": 38, "file": "drive.flac", "at": 0, "length": 3.6 },
+    { "note": 43, "file": "drive.flac", "at": 3.6, "length": 3.6 },
+    { "note": 48, "file": "drive.flac", "at": 7.2, "length": 3.6 },
+    { "note": 53, "file": "drive.flac", "at": 10.8, "length": 3.6 }
+  ]
+}

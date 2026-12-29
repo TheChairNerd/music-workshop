@@ -1,0 +1,19 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "piano",
+  "name": "Piano",
+  "names": { "es": "Piano" },
+  "family": "keys",
+  "play": { "held": false, "ring": 1.1, "reach": [30, 89], "pan": -0.18, "wet": 0.32 },
+  "zones": [
+    { "note": 36, "file": "piano.flac", "at": 0, "length": 4 },
+    { "note": 43, "file": "piano.flac", "at": 4, "length": 4 },
+    { "note": 50, "file": "piano.flac", "at": 8, "length": 4 },
+    { "note": 57, "file": "piano.flac", "at": 12, "length": 4 },
+    { "note": 64, "file": "piano.flac", "at": 16, "length": 4 },
+    { "note": 71, "file": "piano.flac", "at": 20, "length": 4 },
+    { "note": 78, "file": "piano.flac", "at": 24, "length": 4 },
+    { "note": 85, "file": "piano.flac", "at": 28, "length": 4 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "glass",
+  "name": "Glass",
+  "names": { "es": "Vidrio" },
+  "family": "bell",
+  "play": { "held": false, "ring": 1.1, "reach": [60, 88], "pan": -0.36, "wet": 0.62 },
+  "zones": [
+    { "note": 64, "file": "glass.flac", "at": 0, "length": 4 },
+    { "note": 72, "file": "glass.flac", "at": 4, "length": 4 },
+    { "note": 80, "file": "glass.flac", "at": 8, "length": 4 }
+  ]
+}

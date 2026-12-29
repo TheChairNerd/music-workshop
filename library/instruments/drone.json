@@ -1,0 +1,14 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "drone",
+  "name": "Hurdy-gurdy",
+  "names": { "es": "Zanfona" },
+  "family": "bowed",
+  "play": { "held": true, "reach": [35, 53], "pan": 0, "wet": 0.25 },
+  "zones": [
+    { "note": 38, "file": "drone.flac", "at": 0, "length": 7 },
+    { "note": 43, "file": "drone.flac", "at": 7, "length": 7 },
+    { "note": 50, "file": "drone.flac", "at": 14, "length": 7 }
+  ]
+}

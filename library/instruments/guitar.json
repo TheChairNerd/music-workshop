@@ -1,0 +1,17 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "guitar",
+  "name": "Electric guitar",
+  "names": { "es": "Guitarra eléctrica" },
+  "family": "plucked",
+  "play": { "held": false, "ring": 0.7, "reach": [40, 77], "pan": 0.2, "wet": 0.52 },
+  "zones": [
+    { "note": 42, "file": "guitar.flac", "at": 0, "length": 4 },
+    { "note": 48, "file": "guitar.flac", "at": 4, "length": 4 },
+    { "note": 54, "file": "guitar.flac", "at": 8, "length": 4 },
+    { "note": 60, "file": "guitar.flac", "at": 12, "length": 4 },
+    { "note": 66, "file": "guitar.flac", "at": 16, "length": 4 },
+    { "note": 72, "file": "guitar.flac", "at": 20, "length": 4 }
+  ]
+}

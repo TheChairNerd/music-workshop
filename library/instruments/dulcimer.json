@@ -1,0 +1,18 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "dulcimer",
+  "name": "Dulcimer",
+  "names": { "es": "Salterio" },
+  "family": "plucked",
+  "play": { "held": false, "ring": 1.1, "reach": [51, 90], "pan": 0.38, "wet": 0.36 },
+  "zones": [
+    { "note": 55, "file": "dulcimer.flac", "at": 0, "length": 3.6 },
+    { "note": 60, "file": "dulcimer.flac", "at": 3.6, "length": 3.6 },
+    { "note": 65, "file": "dulcimer.flac", "at": 7.2, "length": 3.6 },
+    { "note": 70, "file": "dulcimer.flac", "at": 10.8, "length": 3.6 },
+    { "note": 75, "file": "dulcimer.flac", "at": 14.4, "length": 3.6 },
+    { "note": 80, "file": "dulcimer.flac", "at": 18, "length": 3.6 },
+    { "note": 85, "file": "dulcimer.flac", "at": 21.6, "length": 3.6 }
+  ]
+}

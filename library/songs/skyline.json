@@ -1,0 +1,56 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "skyline",
+  "title": "Skyline",
+  "titles": { "es": "Perfil de ciudad" },
+  "notes": "Modern Age: guitars over a piano that never rests.",
+  "mode": "ionian",
+  "key": 57,
+  "step": 0.246,
+  "bar": 8,
+  "age": 7,
+  "own": true,
+  "form": [
+    "O:piano",
+    "O:piano+pad+tick",
+    "A:piano+pad+low+kit+gtr",
+    "B:piano+pad+low+kit+tick+glass+gtr",
+    "A:piano+pad+low+kit+tick+gtr+viols",
+    "O:piano+pad"
+  ],
+  "sections": {
+    "O": {
+      "chords": "1 5 6 4",
+      "parts": [
+        { "tag": "piano", "i": "piano", "oct": 0, "v": 0.28, "a": "1 5 8 5 10 8 5 8" },
+        { "tag": "pad", "i": "pad", "oct": -1, "v": 0.2, "p": "1 5 8" },
+        { "tag": "tick", "v": 0.12, "d": "x x x x x x x x" }
+      ]
+    },
+    "A": {
+      "chords": "1 5 6 4 1 5 6 4",
+      "parts": [
+        { "tag": "piano", "i": "piano", "oct": 0, "v": 0.24, "a": "1 5 8 5 10 8 5 8" },
+        { "tag": "pad", "i": "pad", "oct": -1, "v": 0.2, "p": "1 5 8" },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.17, "p": "1 5 10" },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.46, "a": "1 _ _ _ . . 1 1" },
+        { "tag": "kit", "v": 0.3, "d": "E . e . . E e ." },
+        { "tag": "tick", "v": 0.12, "d": "x x x x x x x x" },
+        { "tag": "gtr", "i": "guitar", "oct": 0, "v": 0.45, "n": "5 _ _ 6 5 _ 3 _ | 2 _ _ _ _ _ 3 2 | 1 _ _ 2 3 _ 5 _ | 4 _ _ _ _ _ . . | 5 _ _ 6 8 _ 7 _ | 7 _ 5 _ _ _ 6 7 | 8 _ _ 7 6 _ 3 _ | 4 _ _ _ . . . ." }
+      ]
+    },
+    "B": {
+      "chords": "6 4 1 5 6 4 1 5",
+      "parts": [
+        { "tag": "piano", "i": "piano", "oct": 0, "v": 0.24, "a": "1 5 8 5 10 8 5 8" },
+        { "tag": "pad", "i": "pad", "oct": -1, "v": 0.22, "p": "1 5 8" },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.46, "a": "1 _ . 1 . . 5, _" },
+        { "tag": "kit", "v": 0.32, "d": "E . e . E E e ." },
+        { "tag": "tick", "v": 0.13, "d": "x x x x x x H ." },
+        { "tag": "glass", "i": "glass", "oct": 1, "v": 0.1, "a": ". . 5 . . 8 . 10" },
+        { "tag": "gtr", "i": "guitar", "oct": 0, "v": 0.48, "n": "10 _ _ 9 8 _ 6 _ | 8 _ _ 6 4 _ _ . | 5 _ 8 _ 10 _ 8 _ | 9 _ _ _ 7 _ . . | 10 _ _ 11 10 _ 8 _ | 11 _ _ 10 8 _ 6 _ | 8 _ 5 _ 3 _ 5 _ | 5 _ _ _ _ _ . ." }
+      ]
+    }
+  }
+}

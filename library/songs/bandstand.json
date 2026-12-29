@@ -1,0 +1,58 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "bandstand",
+  "title": "Bandstand",
+  "titles": { "es": "El quiosco" },
+  "notes": "Steam Age: a band in the park.",
+  "mode": "ionian",
+  "key": 58,
+  "step": 0.205,
+  "bar": 8,
+  "age": 5,
+  "own": true,
+  "form": [
+    "I:kit",
+    "A:kit+low+pah+brass",
+    "A:kit+low+pah+brass+clar",
+    "B:kit+low+pah+brass+clar",
+    "A:kit+low+pah+brass+clar+viols",
+    "Z:kit+low+pah+brass"
+  ],
+  "sections": {
+    "I": {
+      "chords": "1 1",
+      "parts": [{ "tag": "kit", "v": 0.36, "d": "B . S g S . S g | B . S g S S R ." }]
+    },
+    "A": {
+      "chords": "1 1 4 1 5 1 2 5",
+      "parts": [
+        { "tag": "kit", "v": 0.32, "d": "B . S g B . S g | B . S g B S S g" },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.5, "a": "1 _ . . 5, _ . ." },
+        { "tag": "pah", "i": "brass", "oct": -1, "v": 0.12, "a": ". . 3+5 . . . 3+5 ." },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.18, "p": "1 5 10" },
+        { "tag": "brass", "i": "brass", "oct": 0, "v": 0.33, "n": "5 _ 5 6 5 _ 3 _ | 1 _ 3 _ 5 _ _ . | 6 _ 6 7 6 _ 4 _ | 5 _ _ _ 3 _ . . | 4 _ 2 _ 7, _ 2 _ | 3 _ 5 _ 1 _ _ . | 2 _ 3 4 6 _ 4 _ | 5 _ _ _ _ _ . ." },
+        { "tag": "clar", "i": "clarinet", "oct": 1, "v": 0.13, "n": "8 7 8 7 8 _ 5 _ | 5 6 7 6 5 _ _ . | 6 7 8 7 8 _ 6 _ | 5 _ 4 _ 3 _ . . | 2 3 4 3 2 _ 4 _ | 5 6 5 4 3 _ _ . | 4 5 6 5 4 _ 6 _ | 7 _ 6 _ 5 _ . ." }
+      ]
+    },
+    "B": {
+      "chords": "4 1 5 1 4 1 2/5 1",
+      "parts": [
+        { "tag": "kit", "v": 0.32, "d": "B . S . B . S g" },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.5, "a": "1 _ . . 5, _ . ." },
+        { "tag": "pah", "i": "brass", "oct": -1, "v": 0.12, "a": ". . 3+5 . . . 3+5 ." },
+        { "tag": "brass", "i": "brass", "oct": 0, "v": 0.31, "n": "8 _ 6 _ 8 _ 6 _ | 5 _ 3 _ 5 _ _ . | 7 _ 5 _ 7 _ 9 _ | 8 _ _ _ 5 _ . . | 8 _ 6 _ 8 _ 9 _ | 10 _ 8 _ 5 _ 3 _ | 4 _ 6 _ 5 _ 7, _ | 1 _ _ _ . . . ." },
+        { "tag": "clar", "i": "clarinet", "oct": 1, "v": 0.12, "n": "4 _ 1 _ 4 _ 6 _ | 3 _ 1 _ 3 _ _ . | 2 _ 7, _ 2 _ 5 _ | 3 _ 5 4 3 _ . . | 4 _ 1 _ 4 _ 6 _ | 8 _ 5 _ 3 _ 1 _ | 6 _ 4 _ 2 _ 5 _ | 3 _ _ _ . . . ." }
+      ]
+    },
+    "Z": {
+      "chords": "4 5 1 1",
+      "parts": [
+        { "tag": "kit", "v": 0.36, "d": "B . S g B . S g | R . . . C . . ." },
+        { "tag": "low", "i": "bass", "oct": -2, "v": 0.5, "a": "1 _ . . 5, _ . ." },
+        { "tag": "pah", "i": "brass", "oct": -1, "v": 0.12, "a": ". . 3+5 . . . 3+5 ." },
+        { "tag": "brass", "i": "brass", "oct": 0, "v": 0.33, "n": "6 _ 6 _ 8 _ 6 _ | 7 _ 7 _ 9 _ 7 _ | 8 _ _ _ 8 _ 8 _ | 8 _ _ _ . . . ." }
+      ]
+    }
+  }
+}

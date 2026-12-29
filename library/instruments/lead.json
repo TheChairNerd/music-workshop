@@ -1,0 +1,15 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "lead",
+  "name": "Synth lead",
+  "names": { "es": "Sinte solista" },
+  "family": "synth",
+  "play": { "held": true, "reach": [55, 84], "pan": 0.1, "wet": 0.42 },
+  "zones": [
+    { "note": 57, "file": "lead.flac", "at": 0, "length": 3 },
+    { "note": 64, "file": "lead.flac", "at": 3, "length": 3 },
+    { "note": 71, "file": "lead.flac", "at": 6, "length": 3 },
+    { "note": 78, "file": "lead.flac", "at": 9, "length": 3 }
+  ]
+}

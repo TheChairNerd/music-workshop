@@ -1,0 +1,16 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "ney",
+  "name": "Ney",
+  "names": { "es": "Ney" },
+  "family": "wind",
+  "play": { "held": true, "reach": [52, 79], "pan": -0.1, "wet": 0.6 },
+  "zones": [
+    { "note": 55, "file": "ney.flac", "at": 0, "length": 4 },
+    { "note": 60, "file": "ney.flac", "at": 4, "length": 4 },
+    { "note": 65, "file": "ney.flac", "at": 8, "length": 4 },
+    { "note": 70, "file": "ney.flac", "at": 12, "length": 4 },
+    { "note": 75, "file": "ney.flac", "at": 16, "length": 4 }
+  ]
+}

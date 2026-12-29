@@ -1,0 +1,16 @@
+{
+  "name": "aetas-music-workshop",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "description": "See, compose and edit the music of Aetas Imperio: a page, a small server and a headless MCP over the same library.",
+  "scripts": {
+    "start": "node server.mjs",
+    "mcp": "node mcp.mjs",
+    "check": "node --test test/core.check.mjs test/mcp.check.mjs test/server.check.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

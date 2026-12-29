@@ -1,0 +1,53 @@
+{
+  "format": "aetas-song",
+  "version": 1,
+  "id": "hay",
+  "title": "Hay",
+  "titles": { "es": "Heno" },
+  "notes": "Summer: a harvest dance.",
+  "mode": "mixo",
+  "key": 62,
+  "step": 0.262,
+  "bar": 8,
+  "seasons": [1],
+  "form": [
+    "O:drum+strum",
+    "A:drum+strum+reed",
+    "A:drum+strum+reed+low+dulcimer",
+    "B:drum+strum+fiddle+low",
+    "B:drum+strum+fiddle+low+dulcimer+viols",
+    "A:drum+strum+reed+flute+low",
+    "O:drum"
+  ],
+  "sections": {
+    "O": {
+      "chords": "1 1 7 1",
+      "parts": [
+        { "tag": "strum", "i": "lute", "oct": 0, "v": 0.4, "a": "1+5 . 8 . 5 8 . 5" },
+        { "tag": "drum", "v": 0.42, "d": "D . t k D . t ." }
+      ]
+    },
+    "A": {
+      "chords": "1 1/7 4/7 1/5 1 7/4 7/7 1",
+      "parts": [
+        { "tag": "strum", "i": "lute", "oct": 0, "v": 0.44, "a": "1+5 . 8 . 5 8 . 5" },
+        { "tag": "low", "i": "oud", "oct": -1, "v": 0.5, "a": "1 _ . 5 1 _ 5 ." },
+        { "tag": "reed", "i": "reed", "oct": 0, "v": 0.31, "n": "1 _ 3 4 5 _ 5 4 | 3 4 5 _ 7 _ 6 5 | 4 _ 6 5 4 3 2 _ | 3 _ 1 _ 5, _ _ . | 1 _ 3 4 5 _ 8 _ | 7 6 5 _ 6 5 4 3 | 2 _ 4 3 2 1 7, _ | 1 _ _ _ . _ _ .", "turn": 0.35 },
+        { "tag": "flute", "i": "flute", "oct": 1, "v": 0.24, "n": "1 _ 3 4 5 _ 5 4 | 3 4 5 _ 7 _ 6 5 | 4 _ 6 5 4 3 2 _ | 3 _ 1 _ 5 _ _ . | 1 _ 3 4 5 _ 8 _ | 7 6 5 _ 6 5 4 3 | 2 _ 4 3 2 1 2 _ | 1 _ _ _ . _ _ ." },
+        { "tag": "dulcimer", "i": "dulcimer", "oct": 1, "v": 0.2, "a": ". . 8 5 . 8 5 3" },
+        { "tag": "drum", "v": 0.44, "d": "D . t k D t t j" }
+      ]
+    },
+    "B": {
+      "chords": "1 5 4 1 1 1/5 4/7 1",
+      "parts": [
+        { "tag": "strum", "i": "lute", "oct": 0, "v": 0.44, "a": "1+5 . 8 . 5 8 . 5" },
+        { "tag": "low", "i": "oud", "oct": -1, "v": 0.5, "a": "1 _ . 1 5 _ 1 ." },
+        { "tag": "dulcimer", "i": "dulcimer", "oct": 1, "v": 0.2, "a": "8 . 5 8 . 5 10 ." },
+        { "tag": "viols", "i": "viols", "oct": -1, "v": 0.2, "p": "1 5" },
+        { "tag": "fiddle", "i": "fiddle", "oct": 0, "v": 0.36, "n": "5 _ 8 _ ~8 7 8 9 | 7 _ 5 _ 5 _ . . | 6 _ 8 _ 7 6 5 4 | 5 _ _ _ . . 3 4 | 5 _ 8 _ ~8 7 8 9 | 10 _ 8 _ 7 _ 5 _ | 6 5 4 3 2 3 4 2 | 1 _ _ _ . . . ." },
+        { "tag": "drum", "v": 0.46, "d": "D . t k d t D j" }
+      ]
+    }
+  }
+}

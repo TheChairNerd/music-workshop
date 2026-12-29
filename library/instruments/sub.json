@@ -1,0 +1,15 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "sub",
+  "name": "Deep bass",
+  "names": { "es": "Bajo profundo" },
+  "family": "synth",
+  "play": { "held": true, "reach": [26, 50], "pan": 0, "wet": 0.04 },
+  "zones": [
+    { "note": 28, "file": "sub.flac", "at": 0, "length": 2.4 },
+    { "note": 34, "file": "sub.flac", "at": 2.4, "length": 2.4 },
+    { "note": 40, "file": "sub.flac", "at": 4.8, "length": 2.4 },
+    { "note": 46, "file": "sub.flac", "at": 7.2, "length": 2.4 }
+  ]
+}

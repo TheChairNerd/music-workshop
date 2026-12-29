@@ -1,0 +1,18 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "lute",
+  "name": "Lute",
+  "names": { "es": "Laúd" },
+  "family": "plucked",
+  "play": { "held": false, "ring": 1.1, "reach": [42, 80], "pan": -0.28, "wet": 0.3 },
+  "zones": [
+    { "note": 45, "file": "lute.flac", "at": 0, "length": 3 },
+    { "note": 50, "file": "lute.flac", "at": 3, "length": 3 },
+    { "note": 55, "file": "lute.flac", "at": 6, "length": 3 },
+    { "note": 60, "file": "lute.flac", "at": 9, "length": 3 },
+    { "note": 65, "file": "lute.flac", "at": 12, "length": 3 },
+    { "note": 70, "file": "lute.flac", "at": 15, "length": 3 },
+    { "note": 75, "file": "lute.flac", "at": 18, "length": 3 }
+  ]
+}

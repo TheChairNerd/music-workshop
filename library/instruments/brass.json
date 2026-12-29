@@ -1,0 +1,17 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "brass",
+  "name": "Brass section",
+  "names": { "es": "Metales" },
+  "family": "brass",
+  "play": { "held": true, "reach": [43, 79], "pan": 0.22, "wet": 0.46 },
+  "zones": [
+    { "note": 46, "file": "brass.flac", "at": 0, "length": 3 },
+    { "note": 52, "file": "brass.flac", "at": 3, "length": 3 },
+    { "note": 58, "file": "brass.flac", "at": 6, "length": 3 },
+    { "note": 64, "file": "brass.flac", "at": 9, "length": 3 },
+    { "note": 70, "file": "brass.flac", "at": 12, "length": 3 },
+    { "note": 76, "file": "brass.flac", "at": 15, "length": 3 }
+  ]
+}

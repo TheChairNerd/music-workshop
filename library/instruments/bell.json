@@ -1,0 +1,13 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "bell",
+  "name": "Bell",
+  "names": { "es": "Campana" },
+  "family": "bell",
+  "play": { "held": false, "ring": 1.1, "reach": [54, 76], "pan": 0.3, "wet": 0.7 },
+  "zones": [
+    { "note": 57, "file": "bell.flac", "at": 0, "length": 5 },
+    { "note": 69, "file": "bell.flac", "at": 5, "length": 5 }
+  ]
+}

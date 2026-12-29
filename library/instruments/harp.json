@@ -1,0 +1,18 @@
+{
+  "format": "aetas-instrument",
+  "version": 1,
+  "id": "harp",
+  "name": "Harp",
+  "names": { "es": "Arpa" },
+  "family": "plucked",
+  "play": { "held": false, "ring": 1.1, "reach": [39, 84], "pan": -0.42, "wet": 0.42 },
+  "zones": [
+    { "note": 43, "file": "harp.flac", "at": 0, "length": 3.6 },
+    { "note": 49, "file": "harp.flac", "at": 3.6, "length": 3.6 },
+    { "note": 55, "file": "harp.flac", "at": 7.2, "length": 3.6 },
+    { "note": 61, "file": "harp.flac", "at": 10.8, "length": 3.6 },
+    { "note": 67, "file": "harp.flac", "at": 14.4, "length": 3.6 },
+    { "note": 73, "file": "harp.flac", "at": 18, "length": 3.6 },
+    { "note": 79, "file": "harp.flac", "at": 21.6, "length": 3.6 }
+  ]
+}
